@@ -183,7 +183,7 @@ const BlogArticle = () => {
           <SocialIcon
             aria-label="Connect with Kevin on LinkedIn"
             icon={<Linkedin />}
-            link="https://it.linkedin.com/in/kevin-cattaneo-3b5a221bb"
+            link="https://www.linkedin.com/in/kevin-c-3b5a221bb"
           />
           <SocialIcon
             aria-label="Read Kevin's Cyber Safe for Everyone series on Medium"
