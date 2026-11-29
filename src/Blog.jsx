@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import { Github, Linkedin, ArrowUpRight } from 'lucide-react';
+import MediumIcon from './MediumIcon';
 import { Link } from 'react-router-dom';
 import ScrollToTop from './ScrollToTop';
 
@@ -129,6 +130,11 @@ const Blog = () => {
             aria-label="Connect with Kevin on LinkedIn"
             icon={<Linkedin />}
             link="https://it.linkedin.com/in/kevin-cattaneo-3b5a221bb"
+          />
+          <SocialIcon
+            aria-label="Read Kevin's Cyber Safe for Everyone series on Medium"
+            icon={<MediumIcon />}
+            link="https://medium.com/@kavano.aresia"
           />
         </div>
         <p className="text-xs font-mono text-slate-600 uppercase tracking-widest">© 2026 Kevin Cattaneo</p>
