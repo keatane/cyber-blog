@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import { ArrowLeft, Github, Linkedin } from 'lucide-react';
+import MediumIcon from './MediumIcon';
 import { Link, useParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -183,6 +184,11 @@ const BlogArticle = () => {
             aria-label="Connect with Kevin on LinkedIn"
             icon={<Linkedin />}
             link="https://it.linkedin.com/in/kevin-cattaneo-3b5a221bb"
+          />
+          <SocialIcon
+            aria-label="Read Kevin's Cyber Safe for Everyone series on Medium"
+            icon={<MediumIcon />}
+            link="https://medium.com/@kavano.aresia"
           />
         </div>
         <p className="text-xs font-mono text-slate-600 uppercase tracking-widest">© 2026 Kevin Cattaneo</p>
